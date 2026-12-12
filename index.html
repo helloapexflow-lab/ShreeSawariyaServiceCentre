@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Shree Sawariya Service Centre | Multi-Brand Car Service, Foam Wash &amp; Modification, Mandsaur</title>
+<meta name="description" content="Multi-brand car servicing, foam washing and custom car modification at 10 No. Naka, Pratapgarh Bypass Road, Mandsaur, M.P. Call +91 91315 61788.">
+<link rel="icon" href="sawariya-logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@600;700;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet">
+<style>
+:root{--k:#0D0F12;--s:#161A20;--r:#DC2626;--r2:#EF4444;--c:#E2E8F0;--g:#16A34A;--w:#fff;--l:#F4F6F9;--e:cubic-bezier(.16,1,.3,1)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{font-family:Inter,sans-serif;color:#1e293b;background:#fff;line-height:1.6;overflow-x:hidden}
+h1,h2,h3{font-family:Outfit,sans-serif;font-weight:800;letter-spacing:-.02em;line-height:1.1}
+a{color:inherit;text-decoration:none}img{max-width:100%;display:block}
+.wrap{max-width:1180px;margin:0 auto;padding:0 20px}
+.mono{font-family:'JetBrains Mono',monospace;text-transform:uppercase;font-weight:600;font-size:.72rem;letter-spacing:.08em}
+.top{background:#080A0C;color:#cbd5e1;font-size:.78rem;padding:7px 0}
+.top .wrap{display:flex;justify-content:space-between;gap:6px 18px;flex-wrap:wrap}
+.top a{color:var(--c);font-weight:600}
+header{position:sticky;top:0;z-index:50;background:rgba(13,15,18,.82);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid rgba(255,255,255,.08)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:68px;gap:12px}
+.brand{display:flex;align-items:center;gap:10px;color:#fff}
+.brand img{height:48px;width:auto;object-fit:contain;background:#fff;border-radius:8px;padding:3px 8px}
+.brand b{font-family:Outfit;font-size:1rem;line-height:1.05;letter-spacing:.02em;display:block}
+.brand small{font-family:'JetBrains Mono';font-size:.6rem;color:var(--r2);letter-spacing:.14em;display:block}
+nav ul{display:flex;gap:24px;list-style:none}
+nav a{color:#cbd5e1;font-weight:500;font-size:.9rem;transition:.2s}nav a:hover{color:#fff}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:12px 22px;border-radius:10px;font-weight:600;font-size:.92rem;border:0;cursor:pointer;color:#fff;transition:transform .3s var(--e),box-shadow .3s;font-family:Inter}
+.btn:hover{transform:translateY(-2px);box-shadow:0 10px 24px rgba(0,0,0,.25)}
+.bg{background:var(--g)}.br{background:var(--r)}.sm{padding:9px 16px;font-size:.84rem}
+.acts{display:flex;gap:8px;align-items:center}
+.burger{display:none;background:none;border:1px solid rgba(255,255,255,.25);color:#fff;border-radius:8px;width:42px;height:40px;font-size:1.3rem;cursor:pointer}
+.mob{display:none;background:var(--k);padding:8px 20px 18px;border-top:1px solid rgba(255,255,255,.08)}
+.mob a{display:block;padding:12px 0;color:#e2e8f0;border-bottom:1px solid rgba(255,255,255,.07)}
+.mob.open{display:block;animation:dn .4s var(--e)}
+@keyframes dn{from{opacity:0;transform:translateY(-10px)}}
+section{padding:84px 0}
+.dark{background:var(--k);color:#e2e8f0}.grey{background:var(--l)}
+.eyebrow{color:var(--r);margin-bottom:12px;display:block}
+h2{font-size:clamp(1.9rem,4vw,2.9rem);margin-bottom:14px}
+.lead{color:#64748b;max-width:620px}.dark .lead{color:#94a3b8}
+.hero{background:radial-gradient(900px 500px at 85% 10%,rgba(220,38,38,.22),transparent 60%),var(--k);color:#fff;padding:64px 0 80px}
+.hero .wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:48px;align-items:center}
+.badge{display:inline-block;background:rgba(220,38,38,.14);border:1px solid rgba(239,68,68,.5);color:#fca5a5;padding:7px 13px;border-radius:99px;margin-bottom:20px}
+.hero h1{font-size:clamp(2.2rem,5vw,3.9rem);margin-bottom:18px}
+.hero h1 span{color:var(--r2)}
+.hero p.sub{color:#b6c0cf;font-size:1.05rem;max-width:540px;margin-bottom:28px}
+.btns{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:30px}
+.trust{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;max-width:480px}
+.trust div{background:var(--s);border:1px solid rgba(255,255,255,.08);border-left:3px solid var(--r);padding:10px 14px;border-radius:8px;font-size:.84rem;font-weight:600}
+.rv{opacity:0;transform:translateY(34px);transition:opacity .9s var(--e),transform .9s var(--e)}
+.rv.in{opacity:1;transform:none}
+.ld{opacity:0;animation:up 1s var(--e) forwards}
+@keyframes up{from{opacity:0;transform:translateY(36px)}to{opacity:1;transform:none}}
+.frame{position:relative;border-radius:20px;overflow:hidden;border:2px solid rgba(226,232,240,.25);box-shadow:0 30px 70px rgba(0,0,0,.45),0 0 0 6px rgba(220,38,38,.12)}
+.frame img{width:100%;height:100%;object-fit:cover;aspect-ratio:4/3;transition:transform .9s var(--e)}
+.hero .frame img{animation:kb 18s ease-in-out infinite alternate}
+@keyframes kb{to{transform:scale(1.12)}}
+.zoom:hover img{transform:scale(1.07)}
+.glass{position:absolute;left:14px;right:14px;bottom:14px;background:rgba(13,15,18,.6);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border:1px solid rgba(255,255,255,.2);color:#fff;padding:12px 16px;border-radius:12px;font-size:.84rem;font-weight:600}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+.ticks{list-style:none;margin:20px 0 26px;display:grid;gap:10px}
+.ticks li{padding-left:28px;position:relative;font-weight:500}
+.ticks li:before{content:"✓";position:absolute;left:0;top:0;width:20px;height:20px;border-radius:50%;background:var(--r);color:#fff;font-size:.7rem;display:grid;place-items:center;margin-top:3px}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;margin-top:40px}
+.card{background:#fff;border-radius:18px;padding:24px;border:1px solid #e5e9ef;transition:transform .5s var(--e),box-shadow .5s;display:flex;flex-direction:column}
+.card:hover{transform:translateY(-6px);box-shadow:0 22px 44px rgba(15,23,42,.12)}
+.ico{width:84px;height:84px;border-radius:18px;background:linear-gradient(145deg,#1c212a,#0D0F12);display:grid;place-items:center;margin-bottom:16px;box-shadow:inset 0 1px 0 rgba(255,255,255,.12),0 8px 18px rgba(13,15,18,.25)}
+.ico svg{width:62px;height:62px;filter:drop-shadow(0 4px 4px rgba(0,0,0,.5))}
+.card h3{font-size:1.12rem;margin-bottom:8px}
+.card p{font-size:.88rem;color:#64748b;flex:1;margin-bottom:14px}
+.card a{color:var(--g);font-weight:600;font-size:.88rem}
+.pk{display:grid;gap:12px;margin:22px 0 28px}
+.pk div{background:var(--s);border:1px solid rgba(255,255,255,.08);border-radius:12px;padding:14px 18px;display:flex;justify-content:space-between;gap:12px;align-items:center}
+.pk b{font-family:Outfit;font-size:1.05rem;color:#fff}.pk span{color:#94a3b8;font-size:.84rem}
+.cmp{position:relative;max-width:900px;margin:36px auto 0;border-radius:20px;overflow:hidden;aspect-ratio:4/3;touch-action:pan-y;user-select:none;-webkit-user-select:none;cursor:ew-resize;border:2px solid #e2e8f0;box-shadow:0 26px 60px rgba(15,23,42,.2)}
+.cmp img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;pointer-events:none}
+.cmp .bf{clip-path:inset(0 50% 0 0)}
+.tag{position:absolute;top:14px;z-index:3;background:rgba(13,15,18,.75);color:#fff;padding:6px 12px;border-radius:6px}
+.tl{left:14px}.tr{right:14px;background:var(--r)}
+.dv{position:absolute;top:0;bottom:0;left:50%;width:3px;background:var(--r);z-index:4;transform:translateX(-50%)}
+.kn{position:absolute;top:50%;left:50%;width:48px;height:48px;border-radius:50%;transform:translate(-50%,-50%);background:linear-gradient(145deg,#fff,#cbd5e1 60%,#94a3b8);border:3px solid var(--r);display:grid;place-items:center;color:var(--r);font-weight:800;box-shadow:0 6px 18px rgba(0,0,0,.4)}
+.tg{display:flex;justify-content:center;gap:10px;margin-top:18px}
+.tg button{padding:10px 24px;border-radius:99px;border:2px solid var(--k);background:#fff;font-weight:600;cursor:pointer;font-family:Inter}
+.tg button.on{background:var(--k);color:#fff}
+.chips{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-top:12px}
+.chips span{background:#fff;border:1px solid #e2e8f0;padding:12px 20px;border-radius:10px;font-family:Outfit;font-weight:700;border-bottom:3px solid var(--r)}
+.mods{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-top:18px}
+.mods span{background:#fff1f1;color:var(--r);padding:6px 12px;border-radius:99px}
+form{background:#fff;border-radius:18px;padding:28px;display:grid;gap:14px;color:#1e293b}
+label{font-size:.8rem;font-weight:600;display:grid;gap:5px}
+input,select{padding:12px 14px;border:1px solid #cbd5e1;border-radius:10px;font:inherit;background:#fff}
+input:focus,select:focus{outline:2px solid var(--r);border-color:transparent}
+.ct{display:grid;gap:16px;margin-top:22px}
+.ct div{background:var(--s);border:1px solid rgba(255,255,255,.08);border-radius:12px;padding:16px 18px}
+.ct small{color:var(--r2);display:block;margin-bottom:4px}
+footer{background:#080A0C;color:#94a3b8;padding:50px 0 28px;font-size:.88rem}
+footer .wrap{display:grid;grid-template-columns:1.4fr 1fr 1.2fr;gap:36px}
+footer img{height:64px;background:#fff;border-radius:10px;padding:4px 10px;margin-bottom:14px}
+footer h4{color:#fff;font-family:Outfit;margin-bottom:10px}footer li{list-style:none;margin:6px 0}footer a:hover{color:#fff}
+.cp{text-align:center;margin-top:30px;padding-top:20px;border-top:1px solid rgba(255,255,255,.08);font-size:.78rem}
+.fw{position:fixed;right:18px;bottom:18px;z-index:60;width:58px;height:58px;border-radius:50%;background:var(--g);display:grid;place-items:center;box-shadow:0 10px 26px rgba(22,163,74,.5);animation:pl 2.4s infinite}
+.fw svg{width:30px;height:30px;fill:#fff}
+@keyframes pl{0%{box-shadow:0 0 0 0 rgba(22,163,74,.55)}70%,100%{box-shadow:0 0 0 18px rgba(22,163,74,0)}}
+@media(max-width:1000px){.grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:860px){nav,.acts .hide{display:none}.burger{display:block}.hero .wrap,.two,footer .wrap{grid-template-columns:1fr}.two{gap:32px}section{padding:60px 0}.top .wrap{justify-content:center;text-align:center}.hero .wrap{gap:36px}.brand b{font-size:.9rem}}
+@media(max-width:520px){.grid{grid-template-columns:1fr}.trust{grid-template-columns:1fr 1fr}.brand img{height:42px}.btn.sm{padding:8px 12px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv,.ld{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<linearGradient id="ch" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff"/><stop offset=".45" stop-color="#cbd5e1"/><stop offset="1" stop-color="#64748b"/></linearGradient>
+<linearGradient id="dk" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#4b5563"/><stop offset="1" stop-color="#111827"/></linearGradient>
+<linearGradient id="rd" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f87171"/><stop offset="1" stop-color="#991b1b"/></linearGradient>
+<linearGradient id="gd" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fde68a"/><stop offset="1" stop-color="#b45309"/></linearGradient>
+<linearGradient id="ic" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#e0f2fe"/><stop offset="1" stop-color="#0284c7"/></linearGradient>
+</defs></svg>
+
+<div class="top"><div class="wrap"><span>📍 10 No. Naka, Pratapgarh Bypass Road, Mandsaur (M.P.)</span><span>Open 7 Days: 9:30 AM – 8:30 PM</span><a href="tel:+919131561788">📞 091315 61788</a></div></div>
+<header><div class="wrap nav">
+<a href="#top" class="brand"><img src="sawariya-logo.png" alt="Shree Sawariya Service Centre logo"><span><b>SHREE SAWARIYA</b><small>SERVICE CENTRE</small></span></a>
+<nav><ul><li><a href="#about">About</a></li><li><a href="#services">Services</a></li><li><a href="#wash">Car Wash</a></li><li><a href="#mod">Modification</a></li><li><a href="#book">Book Slot</a></li></ul></nav>
+<div class="acts"><a class="btn bg sm hide" href="https://wa.me/919131561788" target="_blank" rel="noopener">WhatsApp</a><a class="btn br sm" href="#book">Book Service</a><button class="burger" id="bg" aria-label="Menu">☰</button></div>
+</div>
+<div class="mob" id="mob"><a href="#about">About</a><a href="#services">Services</a><a href="#wash">Car Wash</a><a href="#mod">Modification</a><a href="#book">Book Slot</a><a href="https://wa.me/919131561788" style="color:#4ade80;font-weight:600">WhatsApp Us</a></div>
+</header>
+
+<main id="top">
+<section class="hero"><div class="wrap">
+<div>
+<span class="badge mono ld" style="animation-delay:.05s">Mandsaur's Complete Car Care • Bypass Road</span>
+<h1 class="ld" style="animation-delay:.18s">Multi-Brand Car Servicing, Foam Wash &amp; <span>Custom Modification.</span></h1>
+<p class="sub ld" style="animation-delay:.32s">From routine periodic maintenance and high-pressure snow foam washing to full SUV exterior modifications—trusted car care at 10 No. Naka, Pratapgarh Bypass Road, Mandsaur.</p>
+<div class="btns ld" style="animation-delay:.46s"><a class="btn bg" href="https://wa.me/919131561788?text=Hello%20Shree%20Sawariya%20Service%20Centre%2C%20I%20want%20to%20enquire%20about%20car%20service." target="_blank" rel="noopener">Book on WhatsApp</a><a class="btn br" href="tel:+919131561788">Call 091315 61788</a></div>
+<div class="trust ld" style="animation-delay:.6s"><div>All Car Brands</div><div>Foam Wash Bay</div><div>Custom Modification</div><div>Highway Assistance</div></div>
+</div>
+<div class="ld" style="animation-delay:.4s"><div class="frame"><img src="workshop-front.jpg" alt="Shree Sawariya Service Centre illuminated exterior and service bay"><div class="glass">📍 10 No. Naka, Pratapgarh Bypass Rd, Mandsaur</div></div></div>
+</div></section>
+
+<section id="about"><div class="wrap two">
+<div class="rv"><div class="frame zoom" style="border-color:#e2e8f0;box-shadow:0 26px 60px rgba(15,23,42,.18)"><img src="workshop-interior.jpg" alt="Accessories and alloy wheel display counter" loading="lazy"><div class="glass">In-House Accessories &amp; Alloy Studio</div></div></div>
+<div class="rv"><span class="eyebrow mono">About Us • श्री सांवरिया सर्विस सेन्टर</span>
+<h2>Workshop repairs and a modification studio, under one roof.</h2>
+<p class="lead">Shree Sawariya Service Centre combines complete mechanical and electrical repair with a custom interior and exterior accessories studio, so your car gets fixed and styled in one visit.</p>
+<ul class="ticks"><li>Complete mechanical &amp; electrical repair for all car brands</li><li>Alloy wheels, LED lighting, seat covers, perfumes &amp; detailing</li><li>Transparent, upfront estimates before any work begins</li><li>Highway breakdown support available</li></ul>
+<a class="btn br" href="#book">Book a Slot</a></div>
+</div></section>
+
+<section id="services" class="grey"><div class="wrap">
+<div class="rv" style="text-align:center"><span class="eyebrow mono">Our Services</span><h2>Everything your car needs.</h2><p class="lead" style="margin:0 auto">Eight core services, handled by experienced technicians with clear estimates.</p></div>
+<div class="grid" id="sg"></div>
+</div></section>
+
+<section id="wash" class="dark"><div class="wrap two">
+<div class="rv"><div class="frame zoom"><img src="car-wash.jpg" alt="Technician performing high-pressure snow foam wash" loading="lazy"></div></div>
+<div class="rv"><span class="eyebrow mono">Foam Car Washing &amp; Detailing</span>
+<h2 style="color:#fff">Snow-foam wash that lifts dirt, not paint.</h2>
+<p class="lead">High-pressure foam bay for sedans, hatchbacks and SUVs. Pick the package your car needs.</p>
+<div class="pk"><div><b>Express Pressure Wash</b><span>Quick exterior rinse</span></div><div><b>Snow Foam Exterior + Interior Vacuum</b><span>Full clean</span></div><div><b>Underbody Anti-Rust Wash</b><span>Chassis protection</span></div><div><b>Teflon &amp; Ceramic Shine</b><span>Gloss &amp; protection</span></div></div>
+<a class="btn bg" href="https://wa.me/919131561788?text=Hello%20Shree%20Sawariya%2C%20I%20want%20to%20book%20a%20car%20wash%20slot." target="_blank" rel="noopener">Book Wash Slot on WhatsApp</a></div>
+</div></section>
+
+<section id="mod"><div class="wrap">
+<div class="rv" style="text-align:center"><span class="eyebrow mono">Modification Studio</span><h2>Custom Modification &amp; Makeover: Before vs. After</h2><p class="lead" style="margin:0 auto">Drag the handle or tap Before / After to see a stock Mahindra Scorpio transformed in our bay.</p></div>
+<div class="cmp rv" id="cmp"><img src="after-scorpio.jpg" alt="After: modified glossy black Scorpio"><img class="bf" id="bf" src="before-scorpio.jpg" alt="Before: stock white Scorpio"><span class="tag tl mono">Before • Stock</span><span class="tag tr mono">After • Modified</span><div class="dv" id="dv"><div class="kn">⇆</div></div></div>
+<div class="tg"><button id="tb">Before</button><button id="ta">After</button></div>
+<div class="mods mono"><span>Alloy Upgrade</span><span>LED Projector Headlamps</span><span>Roof Carrier</span><span>Gloss Black Finish</span></div>
+<div style="text-align:center;margin-top:28px"><a class="btn bg" href="https://wa.me/919131561788?text=Hello%20Shree%20Sawariya%2C%20I%20want%20a%20car%20modification%20quote." target="_blank" rel="noopener">Get Modification Quote on WhatsApp</a></div>
+</div></section>
+
+<section class="grey" style="padding:64px 0"><div class="wrap rv" style="text-align:center"><span class="eyebrow mono">Multi-Brand Coverage</span><h2>We service every brand on the road.</h2>
+<div class="chips"><span>Mahindra</span><span>Maruti Suzuki</span><span>Hyundai</span><span>Tata</span><span>Toyota</span><span>Honda</span><span>Ford</span><span>Kia</span><span>Volkswagen</span><span>Bolero / Scorpio Specialists</span></div></div></section>
+
+<section id="book" class="dark"><div class="wrap two" style="align-items:start">
+<div class="rv"><span class="eyebrow mono">Book a Slot</span><h2 style="color:#fff">Visit us or book in 30 seconds.</h2><p class="lead">Fill the form and your request goes straight to our WhatsApp.</p>
+<div class="ct"><div><small class="mono">Address</small>10 No. Naka, Near Pratapgarh Bypass Road, Mandsaur, Madhya Pradesh 458001</div><div><small class="mono">Call / WhatsApp</small><a href="tel:+919131561788">+91 91315 61788</a> • <a href="https://wa.me/919131561788" target="_blank" rel="noopener" style="color:#4ade80">WhatsApp</a></div><div><small class="mono">Working Hours</small>Monday – Sunday: 9:30 AM – 8:30 PM<br>Highway Breakdown Support Available</div></div></div>
+<form id="f" class="rv">
+<label>Your Name<input id="n" required placeholder="Your Name"></label>
+<label>Mobile Number<input id="m" type="tel" required pattern="[0-9+ ]{10,15}" placeholder="Mobile Number"></label>
+<label>Car Model<input id="c" required placeholder="e.g. Scorpio, Swift, Creta"></label>
+<label>Service Type<select id="s"><option>Foam Car Wash &amp; Deep Cleaning</option><option>Custom Modification &amp; Accessories</option><option>Periodic Servicing &amp; Engine Oil</option><option>Engine Scanning &amp; Diagnostics</option><option>Brake, Clutch &amp; Suspension</option><option>Car AC Repair &amp; Gas Refilling</option><option>Denting, Painting &amp; Ceramic Coating</option><option>Wheel Alignment, Balancing &amp; Tyres</option></select></label>
+<label>Preferred Date<input id="d" type="date"></label>
+<button class="btn bg" type="submit">Send Booking on WhatsApp</button>
+</form>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+<div><img src="sawariya-logo.png" alt="Shree Sawariya logo"><p>Multi-Brand Car Servicing, Foam Washing &amp; Custom Car Modification in Mandsaur.</p></div>
+<div><h4>Quick Links</h4><ul><li><a href="#about">About</a></li><li><a href="#services">Services</a></li><li><a href="#wash">Car Wash</a></li><li><a href="#mod">Modification</a></li><li><a href="#book">Book Slot</a></li></ul></div>
+<div><h4>Visit Us</h4><p>10 No. Naka, Near Pratapgarh Bypass Road, Mandsaur, M.P. 458001<br>Mon–Sun: 9:30 AM – 8:30 PM<br><a href="tel:+919131561788">+91 91315 61788</a></p></div>
+</div><p class="cp">© 2026 Shree Sawariya Service Centre, Mandsaur. All rights reserved.</p></footer>
+
+<a class="fw" href="https://wa.me/919131561788" target="_blank" rel="noopener" aria-label="Chat on WhatsApp"><svg viewBox="0 0 32 32"><path d="M16 3C8.8 3 3 8.7 3 15.8c0 2.3.6 4.4 1.7 6.300L3 29l7.100-1.800A13 13 0 0 0 16 28.600c7.200 0 13-5.700 13-12.800S23.200 3 16 3zm6.500 17.500c-.3.800-1.600 1.500-2.200 1.600-.6.100-1.300.1-2.100-.1-.5-.2-1.200-.4-2-.8-3.500-1.500-5.800-5-6-5.300-.2-.2-1.400-1.900-1.400-3.600 0-1.700.9-2.500 1.200-2.900.3-.3.700-.4.900-.4h.7c.2 0 .5-.1.800.6l1 2.400c.1.200.1.400 0 .6l-.5.700c-.2.200-.3.400-.1.700.2.300.9 1.500 2 2.400 1.400 1.200 2.500 1.600 2.900 1.800.3.200.5.100.7-.1l1-1.200c.2-.3.400-.2.700-.1l2.200 1.100c.3.100.5.200.6.400.1.100.1.800-.2 1.700z"/></svg></a>
+
+<script>
+const E='https://wa.me/919131561788?text=';
+const I={
+foam:'<rect x="6" y="22" width="26" height="12" rx="5" fill="url(#rd)"/><rect x="14" y="32" width="8" height="16" rx="3" fill="url(#dk)"/><rect x="30" y="25" width="26" height="5" rx="2.500" fill="url(#ch)"/><circle cx="12" cy="14" r="5" fill="#fff"/><circle cx="20" cy="9" r="6" fill="#e2e8f0"/><circle cx="29" cy="13" r="4" fill="#fff"/><circle cx="52" cy="38" r="2.500" fill="url(#ic)"/><circle cx="58" cy="33" r="2" fill="url(#ic)"/><circle cx="55" cy="45" r="2" fill="url(#ic)"/>',
+wheel:'<circle cx="28" cy="36" r="24" fill="url(#dk)"/><circle cx="28" cy="36" r="19" fill="url(#ch)"/><circle cx="28" cy="36" r="9" fill="url(#dk)"/><g stroke="#1f2937" stroke-width="4"><path d="M28 17v38M9 36h38M15 23l26 26M41 23L15 49"/></g><circle cx="28" cy="36" r="4" fill="url(#rd)"/><circle cx="52" cy="14" r="9" fill="url(#dk)"/><circle cx="52" cy="14" r="5" fill="#e0f2fe"/><circle cx="52" cy="14" r="2" fill="#fff"/>',
+oil:'<rect x="10" y="8" width="18" height="28" rx="3" fill="url(#ch)"/><rect x="10" y="6" width="18" height="6" fill="url(#dk)"/><rect x="14" y="36" width="10" height="14" fill="url(#dk)"/><rect x="12" y="48" width="14" height="6" rx="2" fill="url(#ch)"/><path d="M34 30h22v26a3 3 0 0 1-3 3H37a3 3 0 0 1-3-3z" fill="url(#gd)"/><path d="M38 30V24h6l4 6" fill="url(#dk)"/><path d="M43 38c4 5 5 7 0 11-5-4-4-6 0-11z" fill="#fff" opacity=".8"/>',
+scan:'<rect x="14" y="4" width="34" height="46" rx="6" fill="url(#dk)"/><rect x="19" y="9" width="24" height="18" rx="3" fill="#052e16"/><path d="M22 20l5-4 4 6 4-8 5 4" stroke="#4ade80" stroke-width="2" fill="none"/><circle cx="23" cy="35" r="3" fill="url(#rd)"/><circle cx="31" cy="35" r="3" fill="url(#ch)"/><circle cx="39" cy="35" r="3" fill="url(#ch)"/><rect x="22" y="42" width="18" height="4" rx="2" fill="url(#ch)"/><path d="M31 50v6q0 4 8 4h14" stroke="#374151" stroke-width="3" fill="none"/><path d="M50 13l6 5v5H50z" fill="#f59e0b"/>',
+brake:'<circle cx="26" cy="32" r="24" fill="url(#ch)"/><circle cx="26" cy="32" r="8" fill="url(#dk)"/><g fill="#334155"><circle cx="26" cy="14" r="2"/><circle cx="26" cy="50" r="2"/><circle cx="8" cy="32" r="2"/><circle cx="44" cy="32" r="2"/><circle cx="13" cy="19" r="2"/><circle cx="39" cy="45" r="2"/><circle cx="13" cy="45" r="2"/><circle cx="39" cy="19" r="2"/></g><path d="M36 8a24 24 0 0 1 16 24 24 24 0 0 1-16 24l-4-8a16 16 0 0 0 0-32z" fill="url(#rd)"/><path d="M56 38c-4 1-4 4 0 5s4 4 0 5-4 4 0 5" stroke="url(#ch)" stroke-width="3.500" fill="none"/>',
+ac:'<rect x="8" y="16" width="30" height="30" rx="6" fill="url(#ch)"/><circle cx="23" cy="31" r="9" fill="url(#dk)"/><path d="M23 24v14M16 31h14" stroke="url(#ic)" stroke-width="3"/><rect x="38" y="24" width="8" height="14" fill="url(#dk)"/><circle cx="48" cy="46" r="13" fill="url(#ch)"/><circle cx="48" cy="46" r="10" fill="#0c4a6e"/><path d="M48 46l-5-5" stroke="#fff" stroke-width="2"/><path d="M40 50a9 9 0 0 0 16 0" stroke="url(#ic)" stroke-width="3" fill="none"/><path d="M14 8l4 4m-4 0l4-4M28 6v7" stroke="#7dd3fc" stroke-width="2"/>',
+paint:'<path d="M6 16q0-8 14-8h22q8 0 8 8v6H20q-8 0-8 6v4H6z" fill="url(#rd)"/><rect x="40" y="10" width="14" height="10" rx="2" fill="url(#ch)"/><rect x="20" y="22" width="12" height="30" rx="4" fill="url(#dk)"/><path d="M6 20h6v8H6z" fill="url(#ch)"/><rect x="14" y="40" width="22" height="14" rx="4" fill="url(#gd)" opacity="0"/><path d="M4 10q-3 5 0 10" stroke="#fca5a5" stroke-width="2.500" fill="none"/><path d="M2 46q22-8 52-28" stroke="#fff" stroke-width="3" fill="none" opacity=".75" stroke-linecap="round"/>',
+steer:'<circle cx="28" cy="32" r="22" fill="none" stroke="url(#dk)" stroke-width="8"/><circle cx="28" cy="32" r="22" fill="none" stroke="url(#ch)" stroke-width="2.500"/><path d="M8 32h40M28 32v20" stroke="url(#ch)" stroke-width="6"/><circle cx="28" cy="32" r="7" fill="url(#rd)"/><circle cx="50" cy="14" r="11" fill="#fff" stroke="url(#dk)" stroke-width="2"/><circle cx="50" cy="14" r="6" fill="none" stroke="#dc2626" stroke-width="2"/><circle cx="50" cy="14" r="2" fill="#dc2626"/><path d="M36 22l8-5" stroke="#ef4444" stroke-width="2" stroke-dasharray="3 2"/>'};
+const S=[['foam','Foam Car Wash & Deep Cleaning','High-pressure snow foam wash with interior vacuum and shine.'],['wheel','Custom Car Modification & Accessories','Alloy wheels, LED projector headlamps, roof carriers and styling.'],['oil','Periodic Car Servicing & Engine Oil','Scheduled service, oil and filter changes for every make.'],['scan','Engine Scanning & Diagnostics','OBD scanning to find check-engine and sensor faults fast.'],['brake','Brake, Clutch & Suspension Overhaul','Pads, discs, clutch plates and shocks done right.'],['ac','Car AC Repair & Gas Refilling','Compressor repair, leak check and gas refill for cold cabins.'],['paint','Denting, Painting & Ceramic Coating','Dent removal, colour-matched paint and ceramic protection.'],['steer','Wheel Alignment, Balancing & Tyres','Precision alignment, balancing and new tyre fitting.']];
+document.getElementById('sg').innerHTML=S.map((s,i)=>`<article class="card rv" style="transition-delay:${(i%4)*90}ms"><div class="ico"><svg viewBox="0 0 64 64">${I[s[0]]}</svg></div><h3>${s[1].replace('&','&amp;')}</h3><p>${s[2]}</p><a href="${E}${encodeURIComponent('Hello Shree Sawariya Service Centre, I want to enquire about: '+s[1])}" target="_blank" rel="noopener">Enquire on WhatsApp →</a></article>`).join('');
+// menu
+const mob=document.getElementById('mob');
+document.getElementById('bg').onclick=()=>mob.classList.toggle('open');
+mob.onclick=e=>{if(e.target.tagName=='A')mob.classList.remove('open')};
+// reveal
+const io=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}}),{threshold:.12});
+document.querySelectorAll('.rv').forEach(e=>io.observe(e));
+// slider
+const cmp=document.getElementById('cmp'),bf=document.getElementById('bf'),dv=document.getElementById('dv'),tb=document.getElementById('tb'),ta=document.getElementById('ta');
+let drag=false,raf=0;
+function set(p,smooth){p=Math.max(0,Math.min(100,p));const t=smooth?'.6s var(--e)':'0s';bf.style.transition='clip-path '+t;dv.style.transition='left '+t;bf.style.clipPath=`inset(0 ${100-p}% 0 0)`;dv.style.left=p+'%';tb.classList.toggle('on',p>=95);ta.classList.toggle('on',p<=5)}
+function mv(x){const r=cmp.getBoundingClientRect();cancelAnimationFrame(raf);raf=requestAnimationFrame(()=>set((x-r.left)/r.width*100))}
+cmp.addEventListener('pointerdown',e=>{drag=true;cmp.setPointerCapture(e.pointerId);mv(e.clientX)});
+cmp.addEventListener('pointermove',e=>{if(drag)mv(e.clientX)});
+['pointerup','pointercancel'].forEach(v=>cmp.addEventListener(v,()=>drag=false));
+tb.onclick=()=>set(100,1);ta.onclick=()=>set(0,1);
+// booking
+document.getElementById('f').addEventListener('submit',e=>{e.preventDefault();const v=id=>document.getElementById(id).value.trim();
+const msg=`*New Booking Request – Shree Sawariya Service Centre*\nName: ${v('n')}\nMobile: ${v('m')}\nCar Model: ${v('c')}\nService: ${document.getElementById('s').value}\nPreferred Date: ${v('d')||'Not specified'}`;
+window.open(E+encodeURIComponent(msg),'_blank')});
+document.getElementById('d').min=new Date().toISOString().split('T')[0];
+</script>
+</body>
+</html>
